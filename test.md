@@ -1,4 +1,4 @@
-## 사람인(https://www.saramin.co.kr/zf_user/) 크롤링  
+## 사람인 크롤링  
 **키워드**  
 1. CRA  
 2. CRC  
